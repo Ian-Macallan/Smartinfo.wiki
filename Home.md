@@ -1,6 +1,7 @@
 Welcome to the Smartinfo wiki!
 
-`       SmartInfo (x86 Unicode) : Mon May 27 15:02 2024 1.0.04.015
+`
+       SmartInfo (x86 Unicode) : Mon May 27 15:02 2024 1.0.04.015
 
                          Usage : SmartInfo [options] [deviceNumber or name...]
 
